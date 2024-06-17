@@ -9,16 +9,16 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import f1_score, accuracy_score
 
 st.set_page_config(page_title="Buyout Predictor")
-st.subheader("Please enter the latest and prospective funds information.:")
+st.subheader("Please enter the latest and prospective funds information:")
 
 old, new = st.columns([1,1])
 
 with old:
     fund_1_name     = st.text_input("Latest Fund Name", "ABC Fund I")
-    fund_1_size       = st.number_input ("Prior Fund Name size in million.", 2000)
+    fund_1_size       = st.number_input ("Latest Fund Size in million.", 2000)
 with new:
     fund_2_name     = st.text_input("Prospective Fund Name", "ABC Fund II")
-    fund_2_size       = st.number_input ("Current Fund Name size in million.", 2500)
+    fund_2_size       = st.number_input ("Prospective Fund Size in million.", 2500)
 
 st.subheader("Latest fund quartiles: ")
 
